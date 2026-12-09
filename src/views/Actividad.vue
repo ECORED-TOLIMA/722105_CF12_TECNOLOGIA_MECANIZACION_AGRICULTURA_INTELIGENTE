@@ -19,10 +19,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Misión suelo fértil',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> reconocer las características y propiedades del suelo, los procedimientos de muestreo, las prácticas de conservación y los criterios técnicos para planear labores mecanizadas de preparación y nivelación de terrenos agrícolas, considerando el manejo sostenible, la normativa ambiental y las medidas de seguridad y salud en el trabajo.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO.',
@@ -30,400 +30,669 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Por qué el suelo es fundamental para la producción agrícola?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Porque sirve únicamente para sostener la maquinaria.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+                'Porque proporciona condiciones para el desarrollo de los cultivos.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Porque impide el movimiento del agua.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Porque está compuesto solamente por minerales.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Cuál de los siguientes elementos forma parte de los componentes del suelo?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Únicamente rocas compactas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Solo agua y aire.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
+              texto: 'Minerales, materia orgánica, agua y aire.',
               esCorrecta: true,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'Solamente raíces y organismos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            '¿Cuál propiedad se relaciona con el tamaño de las partículas del suelo?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Textura.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Pendiente.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Drenaje.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Profundidad efectiva.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 4,
-          texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto: '¿Qué permite determinar el muestreo del suelo?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'El color de la maquinaria.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'La velocidad del tractor.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
+              texto: 'El número de trabajadores de la finca.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Las condiciones y propiedades del suelo.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Qué se debe hacer al recolectar submuestras de una misma unidad homogénea?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'Mezclarlas con muestras de cualquier otro lote.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Mezclarlas para obtener una muestra compuesta representativa.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Desechar todas las submuestras menos una.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Agregar fertilizante antes de enviarlas al análisis.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto: '¿Qué describe la variabilidad espacial del suelo?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'Los cambios de humedad durante un solo día.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
+              texto: 'La cantidad de maquinaria disponible.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
+              texto: 'Las diferencias del suelo entre lugares de un terreno.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'El cambio de cultivo entre años.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Cuál es una función de los mapas de suelos en la planeación agrícola?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
+              texto:
+                'Representar información sobre las características y distribución del suelo.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto: 'Reemplazar toda inspección del terreno.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
+              texto: 'Garantizar que todos los sectores sean iguales.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'Determinar automáticamente el mantenimiento del tractor.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
+            '¿Qué proceso consiste en el desprendimiento y transporte de partículas del suelo?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Nivelación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Muestreo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Enmienda.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Erosión.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 9,
+          texto: '¿Cuál práctica contribuye a prevenir la erosión del suelo?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Retirar toda la cobertura vegetal.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Mantener cobertura vegetal y organizar labores según el terreno.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Realizar pasadas innecesarias de maquinaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Trabajar siempre en el sentido de la pendiente.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 10,
+          texto:
+            '¿Cuál es el propósito de una enmienda o correctivo del suelo?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Aumentar siempre la velocidad de la maquinaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Eliminar la necesidad de analizar el suelo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Mejorar determinadas condiciones del suelo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Sustituir todas las prácticas de conservación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 11,
+          texto:
+            '¿Qué debe considerarse antes de seleccionar una labor de preparación del suelo?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Las condiciones del terreno y los requerimientos del cultivo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Únicamente el color del tractor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La preferencia personal del operador sin evaluación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Realizar todas las labores disponibles.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 12,
+          texto: '¿Cuándo se recomienda considerar el subsolado?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'En todos los terrenos como labor obligatoria.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Cuando se desea retirar toda la cobertura vegetal.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Solo para nivelar la superficie.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
+              texto:
+                'Cuando se identifica una capa compactada que requiere intervención.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 12,
-          texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Qué permite organizar el rumbo de labor y las pasadas de maquinaria?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Aumentar las vueltas sin necesidad.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Planificar recorridos y mejorar la cobertura del terreno.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Ignorar los obstáculos del lote.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Evitar toda inspección de la operación.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿Qué información es útil registrar en la planeación de labores mecanizadas?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Solo el nombre del operador.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Únicamente la marca del tractor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Condiciones del lote, labores, maquinaria y recursos.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: 'Datos ajenos a la actividad agrícola.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Qué precaución es importante al trabajar en terrenos en ladera?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Evaluar la pendiente y la seguridad antes de usar maquinaria.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Utilizar cualquier equipo sin consultar sus límites.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Aumentar la velocidad para terminar rápido.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Ignorar el acceso y las posibilidades de maniobra.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué información puede encontrarse en un plano de nivelación?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Únicamente el nombre de la finca.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La lista de alimentos del personal.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La marca y el modelo del tractor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Curvas de nivel, cotas y puntos de referencia.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 17,
+          texto: '¿Cómo se calcula la pendiente porcentual de un terreno?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Distancia horizontal dividida por diferencia de altura, por 100.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Diferencia de altura dividida por distancia horizontal, por 100.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Diferencia de altura más distancia horizontal.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Distancia horizontal menos diferencia de altura.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Para qué sirven las listas de chequeo antes de una labor mecanizada?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Reemplazar la capacitación del operador.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Eliminar la necesidad de inspeccionar el terreno.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Verificar aspectos importantes y detectar omisiones.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Garantizar que nunca ocurran fallas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué busca la normativa ambiental en las labores de preparación y nivelación del suelo?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Promover el uso indiscriminado de maquinaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Evitar toda actividad agrícola.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Permitir la contaminación del terreno.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Proteger los recursos naturales y prevenir el deterioro del suelo.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Qué criterio debe orientar la selección y el uso de elementos de protección personal (EPP)?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La evaluación de los riesgos de la actividad.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'El color favorito del trabajador.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Usar siempre los mismos elementos para todas las labores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Reemplazar todas las medidas de prevención.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia la comprensión de los conceptos sobre el suelo y la planeación de labores mecanizadas, considerando su conservación, el manejo sostenible y la seguridad en las operaciones agrícolas.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
       ],
       mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',

@@ -2,13 +2,12 @@
 .curso-main-container.pb-3
   BannerInterno(icono="fas fa-sitemap" titulo="Síntesis")
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-    p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. Fusce cursus mauris in nulla egestas vulputate. Phasellus viverra accumsan libero, sed luctus diam maximus euismod. Mauris sem risus, tincidunt vel libero in, lobortis commodo ante. Sed pulvinar luctus orci in rhoncus. Nulla ut dapibus risus, ac tempor est. Donec nulla augue, vehicula quis malesuada vitae, fermentum non nisi. Donec tincidunt nibh a magna bibendum rutrum. 
-    
+    p El suelo es un recurso fundamental para la producción agrícola, cuyas características y propiedades determinan su capacidad para el desarrollo de los cultivos. Su análisis mediante el muestreo y la interpretación de mapas permite reconocer su variabilidad y establecer prácticas adecuadas de conservación y manejo sostenible. La planeación de las labores de preparación y nivelación requiere considerar las condiciones del terreno, los métodos de trabajo, la maquinaria, los recursos y la organización de las operaciones. Asimismo, en terrenos inclinados se deben aplicar prácticas que favorezcan la conservación del suelo. Finalmente, el uso de listas de chequeo, el cumplimiento de la normativa ambiental y la aplicación de medidas de seguridad y salud en el trabajo contribuyen a desarrollar las labores mecanizadas de manera eficiente, responsable y segura.
 
     .row.justify-content-center
-      .col-lg-10.mb-5.bgs.p-4.brad
+      .col-lg-12.mb-5.bgs.p-4.brad
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. Fusce cursus mauris in nulla egestas vulputate. Phasellus viverra accumsan libero, sed luctus diam maximus euismod. Mauris sem risus, tincidunt vel libero in, lobortis commodo ante. Sed pulvinar luctus orci in rhoncus. Nulla ut dapibus risus, ac tempor est. Donec nulla augue, vehicula quis malesuada vitae, fermentum non nisi. Donec tincidunt nibh a magna bibendum rutrum. ")
+          img(src="@/assets/curso/sintesis.svg", alt="En la síntesis se presenta la planeación de labores mecanizadas para la preparación y nivelación de suelos agrícolas. Integra el análisis y muestreo del suelo, su conservación, la preparación y nivelación del terreno, el manejo de suelos en ladera, las listas de chequeo y la normativa ambiental y de seguridad y salud en el trabajo.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono
