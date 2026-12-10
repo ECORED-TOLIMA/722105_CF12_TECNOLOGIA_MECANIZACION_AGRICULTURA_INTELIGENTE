@@ -43,7 +43,7 @@
       .row.justify-content-center.align-items-center.mb-4
         .col-lg-6.col-12
           .cajon.C04.cajon-metodologias.px-3.py-2.mb-0
-            p.mb-0.text-center(data-aos="fade-down") El muestreo permite
+            p.mb-0.text-center(data-aos="fade-down") El muestreo permite:
 
       .tarjeta--container.row.mb-4.tema2-cinco-referentes
         .col-md.tarjeta.color-primario.verde-oscuro.p-5
@@ -252,7 +252,7 @@
           .row.mb-0
             p.mb-4 La toma de muestras de suelo requiere seguir un procedimiento organizado que permita obtener información representativa del área estudiada. La calidad de los resultados depende de la selección de los puntos de muestreo, la profundidad de recolección, la limpieza de los instrumentos y el manejo adecuado de las muestras.
             .cajon.cajon.C02.color-primario.px-4.py-4.mb-4
-              p.mb-0 La toma de muestras de suelo requiere seguir un procedimiento organizado que permita obtener información representativa del área estudiada. La calidad de los resultados depende de la selección de los puntos de muestreo, la profundidad de recolección, la limpieza de los instrumentos y el manejo adecuado de las muestras.
+              p.mb-0 El procedimiento debe ajustarse al propósito del análisis, las características del terreno y las indicaciones del laboratorio. Para evaluar la fertilidad, por ejemplo, se pueden recolectar varias submuestras de una unidad de terreno homogénea y mezclarlas para obtener una muestra compuesta. En cambio, cuando se requiere estudiar la variabilidad del suelo, las muestras de diferentes sectores deben mantenerse separadas.
             p La selección de la técnica depende de la forma del terreno, la distribución de sus características y el objetivo del estudio, como se presenta a continuación:
 
       SlyderB.tema2-slyder.mb-4(:datos="datosSlyder3")
@@ -445,7 +445,7 @@
           .p-1
             h3.mb-0.ms-3 Variabilidad espacial del suelo
 
-      p.mb-4 corresponde a las diferencias que presentan las propiedades del suelo entre distintos lugares de un terreno. Estas diferencias pueden observarse en características como la textura, la humedad, la profundidad efectiva, la fertilidad, la compactación y el drenaje.
+      p.mb-4 Corresponde a las diferencias que presentan las propiedades del suelo entre distintos lugares de un terreno. Estas diferencias pueden observarse en características como la textura, la humedad, la profundidad efectiva, la fertilidad, la compactación y el drenaje.
 
       .row.justify-content-center.align-items-center.mb-4
         .col-lg-6.col-12
@@ -498,7 +498,7 @@
           .p-1
             h3.mb-0.ms-3 Variabilidad temporal del suelo
 
-      p.mb-4 corresponde a los cambios que experimentan las propiedades del suelo a lo largo del tiempo. Estos cambios pueden presentarse durante las estaciones climáticas, los ciclos de cultivo o como resultado de las prácticas de manejo.
+      p.mb-4 Corresponde a los cambios que experimentan las propiedades del suelo a lo largo del tiempo. Estos cambios pueden presentarse durante las estaciones climáticas, los ciclos de cultivo o como resultado de las prácticas de manejo.
 
       .row.justify-content-center.align-items-center.mb-4
         .col-lg-6.col-12

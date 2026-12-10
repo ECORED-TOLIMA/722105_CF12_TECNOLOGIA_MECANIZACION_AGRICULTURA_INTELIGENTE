@@ -408,7 +408,8 @@ export default {
       link: 'https://www.fondoriesgoslaborales.gov.co/wp-content/uploads/2018/09/RESOLUCION-0312-DEL-2019.pdf',
     },
     {
-      referencia: 'Presidencia de la República de Colombia. (1974).',
+      referencia:
+        'Presidencia de la República de Colombia. (1974). Decreto 2811 de 1974.',
       link: 'https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1551',
     },
     {
