@@ -252,7 +252,7 @@
           .p-1
             h3.mb-0.ms-3 Suelos limosos
 
-      p.mb-4 Limosos presentan una proporción importante de partículas de limo, cuyo tamaño es intermedio entre la arena y la arcilla. Al tacto, cuando están secos, pueden sentirse suaves y similares a la harina. Entre sus características se encuentran:
+      p.mb-4 Presentan una proporción importante de partículas de limo, cuyo tamaño es intermedio entre la arena y la arcilla. Al tacto, cuando están secos, pueden sentirse suaves y similares a la harina. Entre sus características se encuentran:
 
       .recurso-suelos-arenosos.mb-4
         .row.g-3.align-items-stretch
